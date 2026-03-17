@@ -1,0 +1,5 @@
+# .gitkeep
+# -----------------------------------------------------------------------------
+# This file ensures the tests/ folder is tracked by Git even if empty.
+# Developers can add unit tests here in the future.
+# -----------------------------------------------------------------------------
